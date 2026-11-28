@@ -7,8 +7,8 @@
 -->
 <!-- [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00FF88&center=true&vCenter=true&width=900&lines=ℍ𝕚+𝕥𝕙𝕖𝕣𝕖+👋%2C+𝕀'𝕞+𝔸𝕓𝕕𝕚+𝔻𝕒𝕓𝕒𝕝𝕒;𝔸𝕀+𝔻𝕖𝕧𝕖𝕝𝕠𝕡𝕖𝕣+%7C+𝔸𝕘𝕖𝕟𝕥𝕚𝕔+𝔸𝕀+𝔻𝕖𝕧𝕖𝕝𝕠𝕡𝕖𝕣;ℙ𝕒𝕤𝕤𝕚𝕠𝕟𝕒𝕥𝕖+ℙ𝕣𝕠𝕓𝕝𝕖𝕞+𝕊𝕠𝕝𝕧𝕖𝕣;𝕁𝕖𝕤𝕦𝕤+𝕃𝕠𝕧𝕖𝕤+𝕐𝕠𝕦!!!)](https://git.io/typing-svg) -->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00FF88&center=true&vCenter=true&width=900&lines=ℍ𝕚+𝕥𝕙𝕖𝕣𝕖+👋%2C+𝕀'𝕞+𝔸𝕓𝕕𝕚+𝔻𝕒𝕓𝕒𝕝𝕒;𝔸𝕀+𝔻𝕖𝕧𝕖𝕝𝕠𝕡𝕖𝕣+%7C+𝔸𝕘𝕖𝕟𝕥𝕚𝕔+𝔸𝕀+𝔻𝕖𝕧𝕖𝕝𝕠𝕡𝕖𝕣;𝔽𝕦𝕝𝕝𝕤𝕥𝕒𝕔𝕜+𝔻𝕖𝕧𝕖𝕝𝕠𝕡𝕖𝕣)](https://git.io/typing-svg)
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00FF88&center=true&vCenter=true&width=900&lines=ℍ𝕚+𝕥𝕙𝕖𝕣𝕖+👋%2C+𝕀'𝕞+𝔸𝕓𝕕𝕚+𝔻𝕒𝕓𝕒𝕝𝕒;𝔸𝕀%2F𝕄𝕃+𝔼𝕟𝕘𝕚𝕟𝕖𝕖𝕣+%7C+𝔸𝕘𝕖𝕟𝕥𝕚𝕔+𝔸𝕀+𝕊𝕡𝕖𝕔𝕚𝕒𝕝𝕚𝕤𝕥;𝕊𝕖𝕟𝕚𝕠𝕣+𝔽𝕦𝕝𝕝-𝕊𝕥𝕒𝕔𝕜+𝔻𝕖𝕧𝕖𝕝𝕠𝕡𝕖𝕣)](https://git.io/typing-svg)
 
 <!--# Hi there👋  I'm Abdi Dabala-->
 ## 𝚆𝚎𝚕𝚌𝚘𝚖𝚎 𝚝𝚘 𝙼𝚢 𝙶𝚒𝚝𝙷𝚞𝚋 𝙿𝚛𝚘𝚏𝚒𝚕𝚎!
@@ -25,8 +25,9 @@
 ---
 ## 🙋‍♂️ 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎
 <p>
-  <b>𝙰𝙸/𝙼𝙻 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛 | 𝙰𝚐𝚎𝚗𝚝𝚒𝚌 𝙰𝙸 𝚂𝚙𝚎𝚌𝚒𝚊𝚕𝚒𝚜𝚝 | 𝙵𝚞𝚕𝚕-𝚂𝚝𝚊𝚌𝚔 𝙳𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛 | 𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛</b>
+  <b>𝙰𝙸/𝙼𝙻 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛 | 𝙰𝚐𝚎𝚗𝚝𝚒𝚌 𝙰𝙸 𝚂𝚙𝚎𝚌𝚒𝚊𝚕𝚒𝚜𝚝 | 𝚂𝚎𝚗𝚒𝚘𝚛 𝙵𝚞𝚕𝚕-𝚂𝚝𝚊𝚌𝚔 𝙳𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛</b>
 </p>
+
 <!--
 - 🔭 **𝗪𝗼𝗿𝗸𝗶𝗻𝗴 𝗼𝗻:** AI projects, chatbots & Agentic AI development  
 - 🌱 **𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴:** Advanced Python, AI orchestration & software engineering  
@@ -51,9 +52,11 @@
 - 🤝 **𝗪𝗼𝗿𝗸 𝗔𝘃𝗮𝗶𝗹𝗮𝗯𝗶𝗹𝗶𝘁𝘆:** Remote (Worldwide) | On-site (Adama, Ethiopia)
 
 
-[My Website](https://abdi7d.github.io/My-Portfolio/)
+<!-- [My Website](https://abdi7d.github.io/My-Portfolio/) -->
+[My Website](https://abdidabalaportifolio.onrender.com/)
 <!--[My Website](https://abdidabala.netlify.app/)-->
 
+[![Abdi's GitHub Activity](https://github.pumbas.net/api/contributions/abdi7d?colour=00F9FF&bgColour=0D1117&dotColour=FFD700&days=365)](https://github.com/abdi7d)
 
 
 ## 𝚃𝚎𝚌𝚑 𝚂𝚝𝚊𝚌𝚔/𝚃𝚘𝚘𝚕𝚜
@@ -120,7 +123,6 @@
 
 
 [![Abdi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=abdi7d&theme=react-dark&hide_border=true&bg_color=0d1117&color=00F9FF&line=FFD700&point=00F9FF)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
 
 ---
 
