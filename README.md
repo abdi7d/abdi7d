@@ -25,18 +25,88 @@
 ---
 ## 🙋‍♂️ 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎
 <p>
-  <b>𝙰𝙸 𝙳𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛 | 𝙰𝚐𝚎𝚗𝚝𝚒𝚌 𝙰𝙸 𝙳𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛 | 𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛</b>
+  <b>𝙰𝙸/𝙼𝙻 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛 | 𝙰𝚐𝚎𝚗𝚝𝚒𝚌 𝙰𝙸 𝚂𝚙𝚎𝚌𝚒𝚊𝚕𝚒𝚜𝚝 | 𝙵𝚞𝚕𝚕-𝚂𝚝𝚊𝚌𝚔 𝙳𝚎𝚟𝚎𝚕𝚘𝚙𝚎𝚛 | 𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛</b>
 </p>
-
+<!--
 - 🔭 **𝗪𝗼𝗿𝗸𝗶𝗻𝗴 𝗼𝗻:** AI projects, chatbots & Agentic AI development  
 - 🌱 **𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴:** Advanced Python, AI orchestration & software engineering  
 - 👯 **𝗖𝗼𝗹𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗶𝗻𝗴:** Open to open-source AI tools & educational projects  
 - 🤔 **𝗘𝘅𝗽𝗹𝗼𝗿𝗶𝗻𝗴:** Optimizing AI pipelines & building efficient Agentic AI systems  
 - 💬 **𝗔𝘀𝗸 𝗺𝗲 𝗮𝗯𝗼𝘂𝘁:** Python, Agentic AI & software development  
 - 📚 **𝗣𝗮𝘀𝘀𝗶𝗼𝗻𝗮𝘁𝗲 𝗮𝗯𝗼𝘂𝘁:** Exploring new technologies & building impactful projects
+-->
+
+
+- 🔭 **𝗪𝗼𝗿𝗸𝗶𝗻𝗴 𝗼𝗻:** Building AI-powered applications, autonomous AI agents, multi-agent systems & full-stack software solutions.
+- 🌱 **𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴:** Advanced AI engineering, LLM orchestration, multi-agent architectures & scalable software architecture.
+- 👯 **𝗖𝗼𝗹𝗹𝗮𝗯𝗼𝗿𝗮𝘁𝗶𝗻𝗴:** Working on AI/ML-powered projects, Agentic AI systems & full-stack software development.
+- 🤔 **𝗘𝘅𝗽𝗹𝗼𝗿𝗶𝗻𝗴:** Advanced RAG systems, AI automation, intelligent agents, AI workflows & production-ready AI applications.
+- 💬 **𝗔𝘀𝗸 𝗺𝗲 𝗮𝗯𝗼𝘂𝘁:** AI/ML Engineering, Agentic AI, Multi-Agent Systems, LLMs, RAG, Python, React, Laravel & Full-Stack Development.
+- 📚 **𝗣𝗮𝘀𝘀𝗶𝗼𝗻𝗮𝘁𝗲 𝗮𝗯𝗼𝘂𝘁:** AI, Technology & Innovation.
+- 💡 **𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝗲𝗱 𝗶𝗻:** Transforming ideas into intelligent products, automating complex processes & creating scalable digital solutions.
+
+
+### 🌍 𝙾𝚙𝚎𝚗 𝚃𝚘 𝚆𝚘𝚛𝚔
+---
+- 🤝 **𝗪𝗼𝗿𝗸 𝗔𝘃𝗮𝗶𝗹𝗮𝗯𝗶𝗹𝗶𝘁𝘆:** Remote (Worldwide) | On-site (Adama, Ethiopia)
+
 
 [My Website](https://abdi7d.github.io/My-Portfolio/)
 <!--[My Website](https://abdidabala.netlify.app/)-->
+
+
+
+## 𝚃𝚎𝚌𝚑 𝚂𝚝𝚊𝚌𝚔/𝚃𝚘𝚘𝚕𝚜
+
+<!--
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20(Retrieval%20Augmented%20Generation)-FF6F00?style=for-the-badge&logo=google&logoColor=white) ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-000000?style=for-the-badge&logo=artstation&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+-->
+
+<p align="left">
+  <!-- Programming Languages -->
+  <img src="https://img.icons8.com/color/48/python.png" height="40" title="Python"/>
+  <img src="https://img.icons8.com/color/48/php.png" height="40" title="PHP"/>
+  <img src="https://img.icons8.com/color/48/javascript.png" height="40" title="JavaScript"/>
+  <img src="https://img.icons8.com/color/48/typescript.png" height="40" title="TypeScript"/>
+  
+  <!-- Frontend Development -->
+  <img src="https://img.icons8.com/color/48/html-5.png" height="40" title="HTML5"/>
+  <img src="https://img.icons8.com/color/48/css3.png" height="40" title="CSS3"/>
+  <img src="https://img.icons8.com/color/48/react-native.png" height="40" title="React"/>
+  <img src="https://img.icons8.com/color/48/tailwind_css.png" height="40" title="Tailwind CSS"/>
+  
+  <!-- Backend Development -->
+  <img src="https://img.icons8.com/fluency/48/laravel.png" height="40" title="Laravel"/>
+  <img src="https://img.icons8.com/color/48/nodejs.png" height="40" title="Node.js"/>
+  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="40" title="Node.js"/>
+  <img src="https://cdn.simpleicons.org/express/61DAFB" height="40" title="Express.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
+     height="40"
+     title="FastAPI"/>
+  
+  <!-- Databases -->
+  <img src="https://img.icons8.com/color/48/mysql-logo.png" height="40" title="MySQL"/>
+  <img src="https://img.icons8.com/color/48/mongodb.png" height="40" title="MongoDB"/>
+  <img src="https://img.icons8.com/color/48/postgreesql.png" height="40" title="PostgreSQL"/>
+  
+  <!-- AI / ML / Agentic AI -->
+  <img src="https://img.icons8.com/color/48/tensorflow.png" height="40" title="TensorFlow"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg"
+     height="40"
+     title="PyTorch"/>
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="40" title="Hugging Face"/>
+  <img src="https://avatars.githubusercontent.com/u/126733545?s=48" height="40" title="LangChain"/>
+  <img src="https://avatars.githubusercontent.com/u/139895814?s=48" height="40" title="LangGraph"/>
+  
+  
+  <!-- Tools & Platforms -->
+  <img src="https://img.icons8.com/color/48/git.png" height="40" title="Git"/>
+  <img src="https://img.icons8.com/ios-glyphs/50/FFFFFF/github.png" height="40" title="GitHub"/>
+  <img src="https://img.icons8.com/color/48/visual-studio-code-2019.png" height="40" title="VS Code"/>
+  <img src="https://img.icons8.com/color/48/linux.png" height="40" title="Linux"/>
+  <img src="https://img.icons8.com/color/48/docker.png" height="40" title="Docker"/>
+</p>
+
 
 ---
 ### 𝙿𝚕𝚊𝚝𝚏𝚘𝚛𝚖𝚜 & 𝙲𝚘𝚍𝚒𝚗𝚐 𝙱𝚊𝚍𝚐𝚎𝚜
@@ -48,72 +118,6 @@
 [![Zindi](https://img.shields.io/badge/Zindi-Competitions-6f42c1?style=for-the-badge&logo=zindi&logoColor=white)](https://zindi.africa/users/abdi7d)
 <!-- [![ReadyTensor](https://img.shields.io/badge/ReadyTensor-Profile-blue?style=for-the-badge&logo=readytensor&logoColor=white)](https://app.readytensor.ai/users/abdi7d)-->
 
-
-
----
-## 𝚃𝚎𝚌𝚑 𝚂𝚝𝚊𝚌𝚔/𝚃𝚘𝚘𝚕𝚜
-
-<!--
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20(Retrieval%20Augmented%20Generation)-FF6F00?style=for-the-badge&logo=google&logoColor=white) ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-000000?style=for-the-badge&logo=artstation&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
--->
-<p align="left">
-  <img src="https://img.icons8.com/color/48/python.png" height="40"/>
-  <img src="https://img.icons8.com/color/48/mysql-logo.png" height="40"/>
-  <img src="https://img.icons8.com/color/48/html-5.png" height="40"/>
-  <img src="https://img.icons8.com/color/48/css3.png" height="40"/>
-  <img src="https://img.icons8.com/color/48/javascript.png" height="40"/>
-  <img src="https://img.icons8.com/color/48/git.png" height="40"/>
-  <img src="https://img.icons8.com/ios-glyphs/50/github.png" height="40"/>
-  <img src="https://img.icons8.com/color/48/visual-studio-code-2019.png" height="40"/>
-  <img src="https://img.icons8.com/color/48/linux.png" height="40"/>
-</p>
-
-<!-- <code><img height="50" width="50" src="https://img.icons8.com/color/48/000000/python.png" title="Python"></code>
-<code><img height="50" width="50" src="https://www.mysql.com/common/logos/logo-mysql-170x115.png" title="MySQL"></code>
-<code><img height="50" width="50" src="https://img.icons8.com/color/48/000000/html-5.png" title="HTML5"></code>
-<code><img height="50" width="50" src="https://img.icons8.com/color/48/000000/css3.png" title="CSS3"></code>
-<code><img height="50" width="50" src="https://img.icons8.com/color/48/000000/javascript.png" title="JavaScript"></code>
-<code><img height="50" width="50" src="https://img.icons8.com/color/48/000000/git.png" title="Git"></code>
-<code><img height="50" width="50" src="https://img.icons8.com/ios-glyphs/50/000000/github.png" title="GitHub"></code>
-<code><img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png" title="VS Code"></code>
-<code><img height="50" width="50" src="https://img.icons8.com/color/48/000000/linux.png" title="Linux"></code> -->
-<!--<code><img height="40" width="40" src="https://avatars.githubusercontent.com/u/96372235?s=280&v=4" title="LangChain"></code>
-<code><img height="40" width="40" src="https://img.icons8.com/color/48/000000/google-logo.png" title="RAG"></code>
-<code><img height="40" width="40" src="https://img.icons8.com/ios-filled/50/000000/artificial-intelligence.png" title="Agentic AI"></code>
-<code><img height="40" width="40" src="https://img.icons8.com/ios-filled/50/000000/huggingface.png" title="HuggingFace"></code>-->
----
-
-<!--
-#### 🖥️ Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-
-
-#### 🤖 AI & Frameworks
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20(Retrieval%20Augmented%20Generation)-FF6F00?style=for-the-badge&logo=google&logoColor=white) ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-000000?style=for-the-badge&logo=artstation&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-#### 🌐 Web Technologies
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-
-#### 🛠️ Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-
-### 📊 GitHub Stats
-![Abdi's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdi7d&show_icons=true&theme=tokyonight)  
- 
-
- GitHub Stats
-![Abdi's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdi7d&show_icons=true&theme=tokyonight) ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdi7d&layout=compact&theme=tokyonight)
-  -->
-<!--
----
-
-<p float="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdi7d&show_icons=true&theme=tokyonight" width="300" /> <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdi7d&theme=tokyonight" width="300" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdi7d&layout=compact&theme=tokyonight" width="300" />
-</p>
-
--->
 
 [![Abdi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=abdi7d&theme=react-dark&hide_border=true&bg_color=0d1117&color=00F9FF&line=FFD700&point=00F9FF)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
