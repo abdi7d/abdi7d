@@ -52,8 +52,8 @@
 - 🤝 **𝗪𝗼𝗿𝗸 𝗔𝘃𝗮𝗶𝗹𝗮𝗯𝗶𝗹𝗶𝘁𝘆:** Remote (Worldwide) | On-site (Adama, Ethiopia)
 
 
-<!-- [My Website](https://abdi7d.github.io/My-Portfolio/) -->
-[My Website](https://abdidabalaportifolio.onrender.com/)
+[My Website](https://abdi7d.github.io/My-Portfolio/)
+<!-- [My Website](https://abdidabalaportifolio.onrender.com/)-->
 <!--[My Website](https://abdidabala.netlify.app/)-->
 
 [![Abdi's GitHub Activity](https://github.pumbas.net/api/contributions/abdi7d?colour=00F9FF&bgColour=0D1117&dotColour=FFD700&days=365)](https://github.com/abdi7d)
