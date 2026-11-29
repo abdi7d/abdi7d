@@ -56,7 +56,6 @@
 <!-- [My Website](https://abdidabalaportifolio.onrender.com/)-->
 <!--[My Website](https://abdidabala.netlify.app/)-->
 
-[![Abdi's GitHub Activity](https://github.pumbas.net/api/contributions/abdi7d?colour=00F9FF&bgColour=0D1117&dotColour=FFD700&days=365)](https://github.com/abdi7d)
 
 
 ## 𝚃𝚎𝚌𝚑 𝚂𝚝𝚊𝚌𝚔/𝚃𝚘𝚘𝚕𝚜
@@ -121,6 +120,8 @@
 [![Zindi](https://img.shields.io/badge/Zindi-Competitions-6f42c1?style=for-the-badge&logo=zindi&logoColor=white)](https://zindi.africa/users/abdi7d)
 <!-- [![ReadyTensor](https://img.shields.io/badge/ReadyTensor-Profile-blue?style=for-the-badge&logo=readytensor&logoColor=white)](https://app.readytensor.ai/users/abdi7d)-->
 
+
+[![Abdi's GitHub Activity](https://github.pumbas.net/api/contributions/abdi7d?colour=00F9FF&bgColour=0D1117&dotColour=FFD700&days=365)](https://github.com/abdi7d)
 
 [![Abdi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=abdi7d&theme=react-dark&hide_border=true&bg_color=0d1117&color=00F9FF&line=FFD700&point=00F9FF)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
