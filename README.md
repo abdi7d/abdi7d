@@ -159,3 +159,18 @@
 -->
 ---
 
+## ✍️ Writing, Research & Knowledge Sharing
+<p align="left">
+  <a href="https://medium.com/@abdid.yadata">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
+  </a>
+  <a href="https://app.readytensor.ai/users/abdi7d">
+    <img src="https://img.shields.io/badge/Ready_Tensor-4B32C3?style=for-the-badge&logo=readthedocs&logoColor=white"/>
+  </a>
+  <a href="MY_DEVTO_URL">
+    <img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/>
+  </a>
+  <a href="MY_HASHNODE_URL">
+    <img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white"/>
+  </a>
+</p>
