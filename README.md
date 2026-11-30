@@ -159,7 +159,8 @@
 -->
 ---
 
-## ✍️ Writing, Research & Knowledge Sharing
+## ✍️ 𝚆𝚛𝚒𝚝𝚒𝚗𝚐, 𝚁𝚎𝚜𝚎𝚊𝚛𝚌𝚑 & 𝙺𝚗𝚘𝚠𝚕𝚎𝚍𝚐𝚎 𝚂𝚑𝚊𝚛𝚒𝚗𝚐
+
 <p align="left">
   <a href="https://medium.com/@abdid.yadata">
     <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
@@ -174,3 +175,14 @@
     <img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white"/>
   </a>
 </p>
+
+---
+
+## 𝙳𝚎𝚜𝚒𝚐𝚗, 𝙲𝚛𝚎𝚊𝚝𝚒𝚟𝚒𝚝𝚢 & 𝙸𝚗𝚜𝚙𝚒𝚛𝚊𝚝𝚒𝚘𝚗
+
+<a href="https://www.pinterest.com/abdidabala/" target="_blank">
+  <img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest"/>
+</a>
+<a href="https://dribbble.com/abdi-dabala" target="_blank">
+  <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble"/>
+</a>
