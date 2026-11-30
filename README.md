@@ -66,7 +66,7 @@
 
 <p align="left">
   <!-- Programming Languages -->
-  <img src="https://img.icons8.com/color/48/python.png" height="40" title="Python"/>
+  <img src="https://img.icons8.com/color/48/python.png" height="40" title="Python" />
   <img src="https://img.icons8.com/color/48/php.png" height="40" title="PHP"/>
   <img src="https://img.icons8.com/color/48/javascript.png" height="40" title="JavaScript"/>
   <img src="https://img.icons8.com/color/48/typescript.png" height="40" title="TypeScript"/>
@@ -162,16 +162,16 @@
 ## ✍️ 𝚆𝚛𝚒𝚝𝚒𝚗𝚐, 𝚁𝚎𝚜𝚎𝚊𝚛𝚌𝚑 & 𝙺𝚗𝚘𝚠𝚕𝚎𝚍𝚐𝚎 𝚂𝚑𝚊𝚛𝚒𝚗𝚐
 
 <p align="left">
-  <a href="https://medium.com/@abdid.yadata">
+  <a href="https://medium.com/@abdid.yadata" target="_blank">
     <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
   </a>
-  <a href="https://app.readytensor.ai/users/abdi7d">
+  <a href="https://app.readytensor.ai/users/abdi7d" target="_blank"> 
     <img src="https://img.shields.io/badge/Ready_Tensor-4B32C3?style=for-the-badge&logo=readthedocs&logoColor=white"/>
   </a>
-  <a href="MY_DEVTO_URL">
+  <a href="https://dev.to/abdi7d" target="_blank">
     <img src="https://img.shields.io/badge/DEV.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/>
   </a>
-  <a href="MY_HASHNODE_URL">
+  <a href="https://hashnode.com/@abdi7d" target="_blank">
     <img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white"/>
   </a>
 </p>
