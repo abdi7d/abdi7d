@@ -48,7 +48,6 @@
 
 
 ### 🌍 𝙾𝚙𝚎𝚗 𝚃𝚘 𝚆𝚘𝚛𝚔
----
 - 🤝 **𝗪𝗼𝗿𝗸 𝗔𝘃𝗮𝗶𝗹𝗮𝗯𝗶𝗹𝗶𝘁𝘆:** Remote (Worldwide) | On-site (Adama, Ethiopia)
 
 
@@ -139,7 +138,7 @@
   <a href="mailto:abdid.yadata@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://abdi7d.github.io/My-Portfolio/" target="_blank">
+  <a href="https://abdi-dabala-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-00FF00?style=for-the-badge&logo=Google-Chrome&logoColor=white" />
   </a>
   <a href="https://twitter.com/abdi7d" target="_blank">
