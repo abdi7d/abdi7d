@@ -109,6 +109,7 @@
   <img src="https://img.icons8.com/color/48/docker.png" height="40" title="Docker"/>
 </p>
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdi7d&layout=compact&theme=github_dark)
 
 ---
 ### 𝙿𝚕𝚊𝚝𝚏𝚘𝚛𝚖𝚜 & 𝙲𝚘𝚍𝚒𝚗𝚐 𝙱𝚊𝚍𝚐𝚎𝚜
@@ -123,7 +124,15 @@
 
 [![Abdi's GitHub Activity](https://github.pumbas.net/api/contributions/abdi7d?colour=00F9FF&bgColour=0D1117&dotColour=FFD700&days=365)](https://github.com/abdi7d)
 
+<!--
+[![Abdi's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abdi7d&theme=react-dark&hide_border=true&bg_color=0d1117&color=00F9FF&line=FFD700&point=00F9FF)](https://github.com/abdi7d)
+-->
+
+[![Abdi's GitHub Activity Graph](https://gitshine.com/graph?username=abdi7d&bg_color=0d1117&color=00F9FF&line=FFD700&point=00F9FF&area=true&hide_border=true)](https://github.com/abdi7d)
+
+<!-- 
 [![Abdi's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=abdi7d&theme=react-dark&hide_border=true&bg_color=0d1117&color=00F9FF&line=FFD700&point=00F9FF)](https://github.com/ashutosh00710/github-readme-activity-graph)
+-->
 
 ---
 
