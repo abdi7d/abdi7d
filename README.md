@@ -64,43 +64,43 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white) ![RAG](https://img.shields.io/badge/RAG%20(Retrieval%20Augmented%20Generation)-FF6F00?style=for-the-badge&logo=google&logoColor=white) ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-000000?style=for-the-badge&logo=artstation&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 -->
 
+
+<table>
+<tr>
+<td width="65%" valign="top">
+
 <p align="left">
   <!-- Programming Languages -->
   <img src="https://img.icons8.com/color/48/python.png" height="40" title="Python" />
   <img src="https://img.icons8.com/color/48/php.png" height="40" title="PHP"/>
   <img src="https://img.icons8.com/color/48/javascript.png" height="40" title="JavaScript"/>
   <img src="https://img.icons8.com/color/48/typescript.png" height="40" title="TypeScript"/>
-  
+
   <!-- Frontend Development -->
   <img src="https://img.icons8.com/color/48/html-5.png" height="40" title="HTML5"/>
   <img src="https://img.icons8.com/color/48/css3.png" height="40" title="CSS3"/>
   <img src="https://img.icons8.com/color/48/react-native.png" height="40" title="React"/>
   <img src="https://img.icons8.com/color/48/tailwind_css.png" height="40" title="Tailwind CSS"/>
-  
+
   <!-- Backend Development -->
   <img src="https://img.icons8.com/fluency/48/laravel.png" height="40" title="Laravel"/>
   <img src="https://img.icons8.com/color/48/nodejs.png" height="40" title="Node.js"/>
   <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="40" title="Node.js"/>
   <img src="https://cdn.simpleicons.org/express/61DAFB" height="40" title="Express.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"
-     height="40"
-     title="FastAPI"/>
-  
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" title="FastAPI"/>
+
   <!-- Databases -->
   <img src="https://img.icons8.com/color/48/mysql-logo.png" height="40" title="MySQL"/>
   <img src="https://img.icons8.com/color/48/mongodb.png" height="40" title="MongoDB"/>
   <img src="https://img.icons8.com/color/48/postgreesql.png" height="40" title="PostgreSQL"/>
-  
+
   <!-- AI / ML / Agentic AI -->
   <img src="https://img.icons8.com/color/48/tensorflow.png" height="40" title="TensorFlow"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg"
-     height="40"
-     title="PyTorch"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg" height="40" title="PyTorch"/>
   <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" height="40" title="Hugging Face"/>
   <img src="https://avatars.githubusercontent.com/u/126733545?s=48" height="40" title="LangChain"/>
   <img src="https://avatars.githubusercontent.com/u/139895814?s=48" height="40" title="LangGraph"/>
-  
-  
+
   <!-- Tools & Platforms -->
   <img src="https://img.icons8.com/color/48/git.png" height="40" title="Git"/>
   <img src="https://img.icons8.com/ios-glyphs/50/FFFFFF/github.png" height="40" title="GitHub"/>
@@ -109,7 +109,15 @@
   <img src="https://img.icons8.com/color/48/docker.png" height="40" title="Docker"/>
 </p>
 
+</td>
+<td width="35%" valign="center" align="center">
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdi7d&layout=compact&theme=github_dark)
+
+</td>
+</tr>
+</table>
+
 
 ---
 ### 𝙿𝚕𝚊𝚝𝚏𝚘𝚛𝚖𝚜 & 𝙲𝚘𝚍𝚒𝚗𝚐 𝙱𝚊𝚍𝚐𝚎𝚜
