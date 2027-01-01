@@ -112,7 +112,7 @@
 </td>
 <td width="35%" valign="center" align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdi7d&layout=compact&theme=github_dark)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=abdi7d&layout=compact&theme=github_dark)
 
 </td>
 </tr>
